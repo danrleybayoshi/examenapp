@@ -1,0 +1,13 @@
+<resources>
+    <string name="app_name">ExamenApp</string>
+    <string name="api_key">e6137079</string>
+    <string name="search_hint">Escribe el nombre de la película...</string>
+    <string name="title_search">Buscador de Películas</string>
+    <string name="label_year">Año</string>
+    <string name="label_duration">Duración</string>
+    <string name="label_director">Director</string>
+    <string name="label_genre">Género</string>
+    <string name="label_country">País</string>
+    <string name="label_plot">Sinopsis</string>
+    <string name="error_message">Ocurrió un error. Intenta de nuevo más tarde.</string>
+</resources>

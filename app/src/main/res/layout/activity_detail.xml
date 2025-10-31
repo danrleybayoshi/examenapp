@@ -1,0 +1,113 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:padding="16dp"
+    tools:context=".activities.DetailActivity">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical">
+
+        <!-- Título de la Película -->
+        <TextView
+            android:id="@+id/tvDetailTitle"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:textSize="28sp"
+            android:textStyle="bold"
+            android:textColor="@android:color/black"
+            android:gravity="center_horizontal"
+            android:layout_marginBottom="16dp"
+            tools:text="The Dark Knight"/>
+
+        <!-- Imagen y Datos Principales -->
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal"
+            android:layout_marginBottom="16dp">
+
+            <!-- Poster -->
+            <ImageView
+                android:id="@+id/ivDetailPoster"
+                android:layout_width="120dp"
+                android:layout_height="180dp"
+                android:scaleType="centerCrop"
+                android:contentDescription="Movie Poster"
+                android:src="@drawable/ic_placeholder_movie"/>
+
+            <!-- Datos Secundarios -->
+            <LinearLayout
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_weight="1"
+                android:orientation="vertical"
+                android:layout_marginStart="16dp">
+
+                <TextView style="@style/DetailLabel" android:text="@string/label_year"/>
+                <TextView
+                    android:id="@+id/tvDetailYear"
+                    style="@style/DetailValue"
+                    tools:text="2008"/>
+
+                <TextView style="@style/DetailLabel" android:text="@string/label_duration"/>
+                <TextView
+                    android:id="@+id/tvDetailRuntime"
+                    style="@style/DetailValue"
+                    tools:text="152 min"/>
+
+                <TextView style="@style/DetailLabel" android:text="@string/label_director"/>
+                <TextView
+                    android:id="@+id/tvDetailDirector"
+                    style="@style/DetailValue"
+                    tools:text="Christopher Nolan"/>
+
+                <TextView style="@style/DetailLabel" android:text="@string/label_genre"/>
+                <TextView
+                    android:id="@+id/tvDetailGenre"
+                    style="@style/DetailValue"
+                    tools:text="Action, Crime, Drama"/>
+
+                <TextView style="@style/DetailLabel" android:text="@string/label_country"/>
+                <TextView
+                    android:id="@+id/tvDetailCountry"
+                    style="@style/DetailValue"
+                    tools:text="USA, UK"/>
+
+            </LinearLayout>
+
+        </LinearLayout>
+
+        <!-- Sinopsis -->
+        <TextView style="@style/DetailLabel" android:text="@string/label_plot"/>
+        <TextView
+            android:id="@+id/tvDetailPlot"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:textSize="16sp"
+            android:layout_marginBottom="24dp"
+            tools:text="When the menace known as The Joker emerges..."/>
+
+        <!-- Indicador de Carga -->
+        <ProgressBar
+            android:id="@+id/progressBarDetail"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_gravity="center"
+            android:visibility="gone"/>
+
+        <!-- Mensaje de Error (Oculto por defecto) -->
+        <TextView
+            android:id="@+id/tvErrorMessage"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="@string/error_message"
+            android:textColor="@android:color/holo_red_dark"
+            android:layout_gravity="center_horizontal"
+            android:visibility="gone"/>
+
+    </LinearLayout>
+</ScrollView>
